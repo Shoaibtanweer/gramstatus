@@ -2,13 +2,13 @@
 // This file handles AI-powered content generation using OpenAI's API
 
 // Configuration
-const AI_CONFIG = {
-    apiKey: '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', // Add your OpenAI API key here
-    model: 'gpt-3.5-turbo',
-    maxTokens: 150,
-    temperature: 0.7,
-    apiUrl: 'https://api.openai.com/v1/chat/completions'
-};
+// const AI_CONFIG = {
+//     apiKey: '', // Add not our  OpenAI API key here security purpos 
+//     model: 'gpt-3.5-turbo',
+//     maxTokens: 150,
+//     temperature: 0.7,
+//     apiUrl: 'https://api.openai.com/v1/chat/completions'
+// };
 
 // Generate AI-powered content
 async function generateAIContent(mood, language) {
