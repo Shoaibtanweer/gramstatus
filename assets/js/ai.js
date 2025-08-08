@@ -2,13 +2,13 @@
 // This file handles AI-powered content generation using OpenAI's API
 
 // Configuration
-// const AI_CONFIG = {
-//     apiKey: '', // Add not our  OpenAI API key here security purpos 
-//     model: 'gpt-3.5-turbo',
-//     maxTokens: 150,
-//     temperature: 0.7,
-//     apiUrl: 'https://api.openai.com/v1/chat/completions'
-// };
+const AI_CONFIG = {
+    apiKey: '', // Add not our  OpenAI API key here security purpos 
+    model: 'gpt-3.5-turbo',
+    maxTokens: 150,
+    temperature: 0.7,
+    apiUrl: 'https://api.openai.com/v1/chat/completions'
+};
 
 // Generate AI-powered content
 async function generateAIContent(mood, language) {
